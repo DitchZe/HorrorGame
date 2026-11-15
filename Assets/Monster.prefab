@@ -110,7 +110,7 @@ MonoBehaviour:
   currentState: 0
   target: {fileID: 0}
   speed: 5
-  wanderSpeed: 2
+  wanderSpeed: 10
 --- !u!58 &4571324633158078235
 CircleCollider2D:
   m_ObjectHideFlags: 0
