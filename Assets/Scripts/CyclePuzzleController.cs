@@ -5,6 +5,8 @@ public class CyclePuzzleController : MonoBehaviour
 {
     [Header("Puzzle Settings")]
     public int totalLights = 5;
+
+    public GameObject WinManager;
     
     [Header("Visual Components")]
     public Image[] lightImages; // Assign your 5 Button Images here in order (0 to 4)
@@ -84,7 +86,7 @@ public class CyclePuzzleController : MonoBehaviour
     {
         if (IsPuzzleSolved())
         {
-            Application.Quit();
+            Debug.Log("Game completed");
         }
     }
 }

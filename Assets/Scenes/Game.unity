@@ -4840,15 +4840,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3202054099096955624, guid: cc8d8ddb7872b614d937239994fa0f92, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 3202054099096955624, guid: cc8d8ddb7872b614d937239994fa0f92, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 3202054099096955624, guid: cc8d8ddb7872b614d937239994fa0f92, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 3202054099096955624, guid: cc8d8ddb7872b614d937239994fa0f92, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -5176,6 +5176,50 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: -90.456}
+--- !u!1 &1180182111
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1180182112}
+  - component: {fileID: 1180182113}
+  m_Layer: 0
+  m_Name: Winmanager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1180182112
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1180182111}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -3.06, y: 13.6, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1180182113
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1180182111}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b9d5894ad00a3c4b9e54f5095b691ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WinManager
 --- !u!1001 &1213598872
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5240,6 +5284,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: DefaultInteractable
       objectReference: {fileID: 0}
+    - target: {fileID: 6331761460484859101, guid: 94c126c7a93ec77468b796d1b584b1c6, type: 3}
+      propertyPath: m_TagString
+      value: Interactable
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5250,6 +5298,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6331761460484859101, guid: 94c126c7a93ec77468b796d1b584b1c6, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1213598878}
+    - targetCorrespondingSourceObject: {fileID: 6331761460484859101, guid: 94c126c7a93ec77468b796d1b584b1c6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1213598882}
   m_SourcePrefab: {fileID: 100100000, guid: 94c126c7a93ec77468b796d1b584b1c6, type: 3}
 --- !u!1 &1213598873 stripped
 GameObject:
@@ -5283,6 +5334,23 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractablePuzzleTrigger
   puzzleCanvas: {fileID: 442006728}
+--- !u!114 &1213598882
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1213598873}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c155359e7ac5b4644be0260cebe1b0a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CyclePuzzleController
+  totalLights: 5
+  WinManager: {fileID: 1180182111}
+  lightImages: []
+  colorOn: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  colorOff: {r: 0.5, g: 0.5, b: 0.5, a: 1}
 --- !u!1 &1244038801
 GameObject:
   m_ObjectHideFlags: 0
@@ -8540,6 +8608,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CyclePuzzleController
   totalLights: 5
+  WinManager: {fileID: 0}
   lightImages:
   - {fileID: 674586618}
   - {fileID: 1100991137}
@@ -10935,4 +11004,5 @@ SceneRoots:
   - {fileID: 1725271970}
   - {fileID: 1213598872}
   - {fileID: 1740033012}
+  - {fileID: 1180182112}
   - {fileID: 1089261186}

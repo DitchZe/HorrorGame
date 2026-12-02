@@ -2,6 +2,9 @@ using UnityEngine;
 
 public class WinManager : MonoBehaviour
 {
+
+    public int solved = 0;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
