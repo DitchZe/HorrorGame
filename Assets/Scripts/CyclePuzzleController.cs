@@ -14,6 +14,7 @@ public class CyclePuzzleController : MonoBehaviour
     public Color colorOff = Color.gray;
 
     // Track the true boolean state of each light
+    [SerializeField]
     private bool[] lightStates;
 
     void Start()

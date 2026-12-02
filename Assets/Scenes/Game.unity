@@ -1105,7 +1105,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1853487458}
+      - m_Target: {fileID: 1213598882}
         m_TargetAssemblyTypeName: CyclePuzzleController, Assembly-CSharp
         m_MethodName: OnLightClicked
         m_Mode: 3
@@ -1248,7 +1248,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1853487458}
+      - m_Target: {fileID: 1213598882}
         m_TargetAssemblyTypeName: CyclePuzzleController, Assembly-CSharp
         m_MethodName: OnLightClicked
         m_Mode: 3
@@ -1979,7 +1979,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1853487458}
+      - m_Target: {fileID: 1213598882}
         m_TargetAssemblyTypeName: CyclePuzzleController, Assembly-CSharp
         m_MethodName: OnLightClicked
         m_Mode: 3
@@ -3023,7 +3023,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1853487458}
+      - m_Target: {fileID: 1213598882}
         m_TargetAssemblyTypeName: CyclePuzzleController, Assembly-CSharp
         m_MethodName: OnLightClicked
         m_Mode: 3
@@ -4954,7 +4954,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1853487458}
+      - m_Target: {fileID: 1213598882}
         m_TargetAssemblyTypeName: CyclePuzzleController, Assembly-CSharp
         m_MethodName: OnLightClicked
         m_Mode: 3
@@ -5220,6 +5220,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4b9d5894ad00a3c4b9e54f5095b691ac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WinManager
+  solved: 0
 --- !u!1001 &1213598872
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5351,6 +5352,7 @@ MonoBehaviour:
   lightImages: []
   colorOn: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   colorOff: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  lightStates: 
 --- !u!1 &1244038801
 GameObject:
   m_ObjectHideFlags: 0
@@ -8617,6 +8619,7 @@ MonoBehaviour:
   - {fileID: 332874967}
   colorOn: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   colorOff: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  lightStates: 
 --- !u!4 &1853487459
 Transform:
   m_ObjectHideFlags: 0
