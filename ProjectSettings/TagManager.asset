@@ -9,6 +9,8 @@ TagManager:
   - Ground
   - Monster
   - SoundSource
+  - Wall
+  - Interactable
   layers:
   - Default
   - TransparentFX

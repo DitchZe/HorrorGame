@@ -5,7 +5,8 @@ public enum state
 {
 
     Default,
-    SoundHeard
+    SoundHeard,
+    Stunned
 
 }
 
@@ -23,10 +24,14 @@ public class Monster : MonoBehaviour
     public float wanderSpeed = 2f;
     private bool charging = false;
     private Vector2 randomDirection;
+    private float stunTimer = 60f;
+    private float stunRemaining;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+
+        stunRemaining = stunTimer;
 
         currentState = state.Default;
         rb = GetComponent<Rigidbody2D>();
@@ -58,6 +63,24 @@ public class Monster : MonoBehaviour
                 rb.linearVelocity = (targetP.position - transform.position).normalized * speed;
 
 
+
+                break;
+
+            case state.Stunned:
+
+                if (stunRemaining > 0)
+                {
+
+                    stunRemaining -= Time.deltaTime;
+
+                }
+                else 
+                {
+
+                    stunRemaining = stunTimer;
+                    currentState = state.Default;
+                
+                }
 
                 break;
 
@@ -95,7 +118,7 @@ public class Monster : MonoBehaviour
             Vector2 wallNormal = collision.contacts[0].normal;
 
             randomDirection = Vector2.Reflect(randomDirection, wallNormal).normalized;
-            currentState = state.Default;
+            currentState = state.Stunned;
 
         }
 
