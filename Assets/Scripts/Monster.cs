@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.AI;
+using UnityEngine.SceneManagement;
 
 public enum state 
 {
@@ -60,7 +61,7 @@ public class Monster : MonoBehaviour
                 targetP = target.transform;
 
 
-                rb.linearVelocity = (targetP.position - transform.position).normalized * speed;
+                randomDirection = (targetP.position - transform.position).normalized * speed;
 
 
 
@@ -99,7 +100,6 @@ public class Monster : MonoBehaviour
 
         }
 
-
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
@@ -119,6 +119,13 @@ public class Monster : MonoBehaviour
 
             randomDirection = Vector2.Reflect(randomDirection, wallNormal).normalized;
             currentState = state.Stunned;
+
+        }
+
+        if (collision.gameObject.CompareTag("Player"))
+        {
+
+            SceneManager.LoadScene(SceneManager.GetActiveScene().name);
 
         }
 

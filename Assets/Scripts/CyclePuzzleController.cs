@@ -84,8 +84,7 @@ public class CyclePuzzleController : MonoBehaviour
     {
         if (IsPuzzleSolved())
         {
-            Debug.Log("Puzzle Solved! Unlock the door.");
-            // Add your win logic here (e.g., fire an event, play a sound, load a scene)
+            Application.Quit();
         }
     }
 }
