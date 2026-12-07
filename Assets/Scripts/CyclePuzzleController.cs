@@ -5,6 +5,11 @@ public class CyclePuzzleController : MonoBehaviour
 {
     [Header("Puzzle Settings")]
     public int totalLights = 5;
+    public float minX = -7.5f;
+    public float maxX = 7.5f;
+    public float minY = -3.5f;
+    public float maxY = 3.5f;
+
 
     public GameObject WinManager;
     
@@ -21,6 +26,8 @@ public class CyclePuzzleController : MonoBehaviour
     {
         lightStates = new bool[totalLights];
         RandomizePuzzle();
+        randomizeLocation(minX, maxX, minY, maxY);
+
     }
 
     // Call this function when a user clicks a button. Pass the button's index (0-4).
@@ -88,6 +95,18 @@ public class CyclePuzzleController : MonoBehaviour
         if (IsPuzzleSolved())
         {
             Debug.Log("Game completed");
+            Destroy(gameObject);
+            RandomizePuzzle();
+            GetComponent<InteractablePuzzleTrigger>().ClosePuzzle();
+            WinManager.GetComponent<WinManager>().solved++;
         }
     }
+
+    private void randomizeLocation(float minx, float maxx, float miny, float maxy)
+    {
+        float randomX = Random.Range(minx, maxx);
+        float randomY = Random.Range(miny, maxy);
+        transform.position = new Vector3(randomX, randomY, transform.position.z);
+    }
+
 }

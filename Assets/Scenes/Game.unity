@@ -5231,7 +5231,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2576677696738561989, guid: 94c126c7a93ec77468b796d1b584b1c6, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -8.91
+      value: -9.48
       objectReference: {fileID: 0}
     - target: {fileID: 2576677696738561989, guid: 94c126c7a93ec77468b796d1b584b1c6, type: 3}
       propertyPath: m_LocalPosition.y
@@ -5348,8 +5348,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CyclePuzzleController
   totalLights: 5
+  minX: -7.5
+  maxX: 7.5
+  minY: -3.5
+  maxY: 3.5
   WinManager: {fileID: 1180182111}
-  lightImages: []
+  lightImages:
+  - {fileID: 674586618}
+  - {fileID: 1100991137}
+  - {fileID: 454790311}
+  - {fileID: 324062759}
+  - {fileID: 332874967}
   colorOn: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   colorOff: {r: 0.5, g: 0.5, b: 0.5, a: 1}
   lightStates: 
@@ -8610,6 +8619,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CyclePuzzleController
   totalLights: 5
+  minX: -7.5
+  maxX: 7.5
+  minY: -3.5
+  maxY: 3.5
   WinManager: {fileID: 0}
   lightImages:
   - {fileID: 674586618}

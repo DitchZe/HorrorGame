@@ -14,6 +14,8 @@ public class WinManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+
+        if (solved > 1) { Debug.Log("Level solved!"); }
+
     }
 }

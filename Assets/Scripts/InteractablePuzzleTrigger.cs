@@ -40,7 +40,7 @@ public class InteractablePuzzleTrigger : MonoBehaviour
             playerMovementScript.enabled = false; 
         }
         */
-        Debug.Log("Puzzle opened. Player controls frozen. Enemies are still active!");
+        
     }
 
     public void ClosePuzzle()
