@@ -5,10 +5,10 @@ public class CyclePuzzleController : MonoBehaviour
 {
     [Header("Puzzle Settings")]
     public int totalLights = 5;
-    public float minX = -7.5f;
-    public float maxX = 7.5f;
-    public float minY = -3.5f;
-    public float maxY = 3.5f;
+    public float minX = -29f;
+    public float maxX = -16f;
+    public float minY = 17f;
+    public float maxY = 0f;
 
 
     public GameObject WinManager;
@@ -97,8 +97,7 @@ public class CyclePuzzleController : MonoBehaviour
             Debug.Log("Game completed");
             Destroy(gameObject);
             RandomizePuzzle();
-            GetComponent<InteractablePuzzleTrigger>().ClosePuzzle();
-            WinManager.GetComponent<WinManager>().solved++;
+            UnityEngine.SceneManagement.SceneManager.LoadScene("Menu");
         }
     }
 
@@ -107,6 +106,18 @@ public class CyclePuzzleController : MonoBehaviour
         float randomX = Random.Range(minx, maxx);
         float randomY = Random.Range(miny, maxy);
         transform.position = new Vector3(randomX, randomY, transform.position.z);
+    }
+
+    private void OnTriggerEnter(Collider other)
+    {
+
+        if (other.CompareTag("Wall")) 
+        {
+        
+            randomizeLocation(minX, maxX, minY, maxY);
+
+        }
+
     }
 
 }
