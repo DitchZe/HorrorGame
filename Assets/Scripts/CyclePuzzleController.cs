@@ -5,10 +5,10 @@ public class CyclePuzzleController : MonoBehaviour
 {
     [Header("Puzzle Settings")]
     public int totalLights = 5;
-    public float minX = -29f;
-    public float maxX = -16f;
-    public float minY = 17f;
-    public float maxY = 0f;
+    private float minX = -15.0f;
+    private float maxX = -10.0f;
+    private float minY = -2.0f;
+    private float maxY = 15.0f;
 
 
     public GameObject WinManager;
@@ -106,6 +106,11 @@ public class CyclePuzzleController : MonoBehaviour
         float randomX = Random.Range(minx, maxx);
         float randomY = Random.Range(miny, maxy);
         transform.position = new Vector3(randomX, randomY, transform.position.z);
+
+        if (transform.position.x < minX || transform.position.x > maxX || transform.position.y < minY || transform.position.y > maxY)
+        {
+            randomizeLocation(minX, maxX, minY, maxY);
+        }
     }
 
     private void OnTriggerEnter(Collider other)
